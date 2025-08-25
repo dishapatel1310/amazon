@@ -1,0 +1,157 @@
+
+
+.countainer{
+   width: 100%;
+   height: 900px;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    background-image: url('/img/imageee.jpeg');
+    background-size: 100% 900px;
+    
+}
+.main{
+    padding-right: 900px;
+    color: black;
+}
+.heading1{
+
+    text-transform: uppercase;
+    display: inline;
+}
+a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+  
+}
+
+.count{
+  word-spacing: 30px;
+  
+  height: 30px;
+  
+  margin-left: 100px;
+  margin-top: 05px;
+}
+.fa-magnifying-glass{
+    margin-top: 15px;
+    font-size: 20px;
+    color: white;
+  margin-left: 350px;
+}
+.fa-circle-user{
+    font-size: 30px;
+    color: white;
+
+}
+.type5{
+    color: white;
+    background-color: rgb(102, 102, 212);
+  border-radius: 20px ;
+
+}
+.para{
+    font-size: 20px;
+    margin-top: 30px;
+    margin-left: 10px;
+}
+.para2{
+      font-size: 20px;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+
+.navbar{
+    padding: 10px 10px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+  
+}
+.language-dropdown{
+    position: relative;
+   
+}
+.language-btn{
+    background-color: #1a242f;
+    border: 1px solid #555;
+    color: white;
+    margin-bottom: 460px;
+    margin-right:450px;
+    padding: 8px 16px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+    position: relative;
+  
+}
+.language-btn:hover{
+    background-color: #2c3e50;
+
+}
+.dropdown-panel{
+    display: none;
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background-color: #1a242f;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px black;
+    width: 600px;
+    z-index: 1;
+}
+.language-dropdown:hover .dropdown-panel{
+    display: block;
+}
+.language-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 12px;
+}
+.language-option{
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px;
+    border-radius: 4px;
+}
+.language-option:hover{
+    background-color: #2c3e50;
+}
+
+.left-main{
+    color: white;
+    position:relative;
+    bottom: 400px;
+    left: 20px;
+}
+.heading2{
+    font-size: 60px;
+    margin-top: 30px;
+}
+.btn1{
+    background-color: black;
+    color: white;
+    height: 20px;
+    width: 80px;
+    margin-top: 60px;
+    margin-left: 20px;
+}
+.second-line{
+    display: flex;
+    column-gap: 5px;
+    margin-left: 300px;
+    margin-top: 10px;
+    
+}
+.first-line{
+    margin-left: 300px;
+    display: flex;
+    column-gap: 5px;
+    
+    
+}
